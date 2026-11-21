@@ -1,6 +1,6 @@
 # Hi, I'm echoVic (青雲) 👋
 
-📍 **Guangzhou** | 🤖 **Agent Developer** | 🏢 **ByteDance**
+📍 **Guangzhou** | 🤖 **Agent Engineer** | 🏢 **ByteDance**
 
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -13,39 +13,39 @@
 
 ## 🔭 Now
 
-- **[Orca](https://orcaagent.dev)** — a DeepSeek-native coding agent for the terminal. Rust, MIT, `npm i -g @blade-ai/orca`.
-- **[Pilion Browser](https://github.com/echoVic/pilion-browser)** — a desktop browser that pairs web pages with local or remote agents over the [Agent Client Protocol](https://agentclientprotocol.com). Listed in the official [ACP clients directory](https://agentclientprotocol.com/get-started/clients).
-- **Native Mac apps on [MyGo](https://github.com/egoist/mygo)** — Cleanzo, Clipnest, 留白 and 小海底 are Go apps with native windows; 14 PRs of framework fixes and docs are merged upstream.
-- **[dsh-usage-stats](https://github.com/echoVic/dsh-usage-stats)** — turns the session log into token, cost and tool-time accounting for the DeepSeek Harness web shell.
-- Writing agent internals on [echovic.com](https://echovic.com): source-code handbooks for [Codex](https://www.echovic.com/handbook/codex-internals), [pi](https://www.echovic.com/handbook/pi-internals) and [DeepSeek Harness](https://www.echovic.com/handbook/deepseek-harness-internals), plus postmortems like the Orca result-protocol fix.
+- **Orca** is a DeepSeek-native coding agent written in Rust. Use the TUI for interactive work or `orca exec` for scripts and CI. It supports persistent goals and workflows, and can run inside an ACP client like Pilion. Install with `npm i -g @blade-ai/orca`. [Website](https://orcaagent.dev) · [Source](https://github.com/echoVic/orca-agent)
+- **Pilion Browser** lets local or SSH-connected coding agents work in your browser tabs with your existing login. You can require approval for actions, review the audit log, take over a task, and resume the session later. Builds for macOS, Windows and Linux. [Website](https://pilion.echovic.com/) · [Source](https://github.com/echoVic/pilion-browser) · [ACP clients directory](https://agentclientprotocol.com/get-started/clients)
+- **DeepSeek Harness plugins** include a file editor, search and Git panel (`dsh-workspace-ide`), session usage breakdowns (`dsh-usage-stats`), and the Boss Expert Squad preset with a live team sidebar (`dsh-boss-mode`). [Workspace IDE](https://github.com/echoVic/dsh-workspace-ide) · [Usage Stats](https://github.com/echoVic/dsh-usage-stats) · [Boss Mode](https://github.com/echoVic/boss-skill#deepseek-harness)
 
 ## 🚀 Featured
 
-| Project | What it is |
-|---------|------------|
-| [orca-agent](https://github.com/echoVic/orca-agent) | DeepSeek-native terminal coding agent. TUI for interactive work, `orca exec` for scripts and CI, persistent goal and workflow mode, prefix-cache-friendly prompts. Docs in 7 languages · [orcaagent.dev](https://orcaagent.dev) |
-| [boss-skill](https://github.com/echoVic/boss-skill) | Expert-squad pipeline for coding agents: PM, Architect, UI, Tech Lead, Scrum, FE, BE, QA and DevOps, with hard quality contracts, replayable `.boss/` artifacts and an auto-continuation chain. Works with Claude Code, Codex, OpenClaw, Antigravity and Hermes |
-| [pilion-browser](https://github.com/echoVic/pilion-browser) | Desktop browser for ACP agents: tabs and history on the left, the page in the middle, your agent on the right. macOS, Windows and Linux builds |
+| Project | What it does |
+|---------|--------------|
+| **boss-skill** | Run a single engineering role or take a change through the full expert-squad workflow. Each role writes its result to `.boss/` for an independent verifier to check. [Source](https://github.com/echoVic/boss-skill) |
 | [教员 · jiaoyuan.app](https://jiaoyuan.app) | 遇事不决问教员：基于教员全部作品的经典语录卡片与 AI 对话，用辩证方法论帮你理清职场、人生与重大决策中的实际困惑。内置账号、积分与内容审核，运行在 Cloudflare Workers 上 |
 | [图文工厂 · tietulab.com](https://tietulab.com) | AI image-and-text generator for 小红书 / 微信 / 抖音 creators: one sentence in; topic, 3:4 cards, title, tags and post copy out |
 | [Markdown2X](https://markdown2x.com) | Preview, format and publish long-form X Articles from Markdown ([x-article-md](https://github.com/echoVic/x-article-md)) |
 
-*Full project list, with stars and recent commit activity: [echovic.com/projects](https://echovic.com/projects).*
+*Full project list and downloads on [echovic.com/projects](https://www.echovic.com/projects).*
 
 ## 🗡️ Blade
 
-The TypeScript side of the same work: [blade-code](https://github.com/echoVic/blade-code), a CLI + Web + headless coding agent (`npm i -g blade-code`), and [blade-agent-sdk](https://github.com/echoVic/blade-agent-sdk), a session-first agent SDK for Node.js (`@blade-ai/agent-sdk`).
+The TypeScript side of the same work. **blade-code** is a CLI, web and headless coding agent (`npm i -g blade-code`). **Blade Agent SDK** is a session-first SDK for Node.js (`@blade-ai/agent-sdk`). [blade-code](https://github.com/echoVic/blade-code) · [blade-agent-sdk](https://github.com/echoVic/blade-agent-sdk)
 
-## 🍃 Mac apps
+## 🍃 Desktop apps
 
-Small native apps written in Go on [MyGo](https://github.com/egoist/mygo). Downloads are on each repo's Releases page.
+Small desktop apps built with Go and native windows. [MyGo](https://github.com/egoist/mygo)
 
-- **[Cleanzo](https://github.com/echoVic/cleanzo)** — a safety-first macOS cleaner: rule-based junk cleanup, disk space analysis, large files, similar photos, an app uninstaller, and app updates as of 0.4. About 8 MB.
-- **[Clipnest](https://github.com/echoVic/clipnest)** — keyboard-first clipboard history (⌘⇧V): 1–9 / arrows / scroll to pick, SQLite-backed search across text, code, links and images, snippets and per-app exclusions. macOS and Windows.
-- **[留白 · Liubai](https://github.com/echoVic/liubai)** — 极简的 Markdown 写作桌：11 套主题、表格与图片、公式和图表、双链与全文搜索，导出 PDF / Word / HTML；免费开源，Windows 内测中。
-- **[小海底 · Little Reef](https://github.com/echoVic/little-reef)** — 用专注时间养出一片小海底：番茄钟、会慢慢长大的水族馆、偶尔来访的鱼，还有 20 种公共领域的实录背景音。
+| App | What it does |
+|-----|--------------|
+| **Cleanzo** | 看 AI 工具和开发环境占了多少空间。清理前逐项确认，选中的个人文件移进废纸篓或回收站。macOS / Windows。 [主页](https://cleanzo.echovic.com/) · [源码](https://github.com/echoVic/cleanzo) |
+| **Clipnest** | 用键盘找回剪贴板历史，支持常用语和本地图片文字搜索。macOS / Windows。 [主页](https://clipnest.echovic.com/) · [源码](https://github.com/echoVic/clipnest) |
+| **留白 · Liubai** | 打开就能写的 Markdown 编辑器，文件保留为 `.md`，支持导出 PDF、Word 和 HTML。macOS，另有 Windows 内测版。 [主页](https://liubai.echovic.com/) · [源码](https://github.com/echoVic/liubai) |
+| **小海底 · Little Reef** | 每完成一轮专注，水草就长高一点，偶尔还有鱼虾来访。提供 Apple 芯片 Mac 安装包。 [主页](https://reef.echovic.com/) · [源码](https://github.com/echoVic/little-reef) |
+| **CurlGo** | 本地 API 客户端，支持 HTTP、SSE、WebSocket 和 curl 导入导出。另有独立 CLI 和 Agent Skill。提供 Apple 芯片 Mac 和 Windows 安装包。 [主页](https://curlgo.echovic.com/) · [源码](https://github.com/echoVic/curlgo) |
+| **钉图 · Pinstill** | 截图之后就地标注，或者把截图钉在桌面上方便对照。macOS。 [主页](https://pinstill.echovic.com/) · [源码](https://github.com/echoVic/Pinstill) |
 
-The ecosystem around them: **[awesome-mygo-apps](https://github.com/echoVic/awesome-mygo-apps)** — 33 apps and UI libraries, each verified against its `go.mod`.
+**awesome-mygo-apps** lists apps and UI libraries verified against their `go.mod`. [List](https://github.com/echoVic/awesome-mygo-apps)
 
 ## ✍️ Latest posts
 
@@ -56,14 +56,14 @@ The ecosystem around them: **[awesome-mygo-apps](https://github.com/echoVic/awes
 - [从 0 到 1 搭建自己的 Coding Agent（二）：Harness 是什么](https://www.echovic.com/blog/ai/coding-agent-series-02-harness) · 2026-11-14
 - [从 0 到 1 搭建自己的 Coding Agent（一）：先看清一个 Coding Agent 由哪几层组成](https://www.echovic.com/blog/ai/coding-agent-series-01-layers) · 2026-11-13<!-- BLOG-POST-LIST:END -->
 
-More on [echovic.com](https://echovic.com) · [RSS](https://echovic.com/rss.xml)
+Source-code handbooks for [Codex](https://www.echovic.com/handbook/codex-internals), [pi](https://www.echovic.com/handbook/pi-internals) and [DeepSeek Harness](https://www.echovic.com/handbook/deepseek-harness-internals). More on [echovic.com](https://echovic.com) · [RSS](https://echovic.com/rss.xml)
 
 📖 Long-form: **[给 Vibe Coder 的设计模式](https://github.com/echoVic/design-patterns-for-vibe-coders)** — 17 chapters + 2 appendices on telling which abstractions in AI-written code are worth keeping (HTML / PDF / Markdown).
 
 ## 🌍 Upstream contributions
 
 - **[OpenClaw](https://github.com/openclaw/openclaw)** — 18 merged PRs: Feishu/Lark tools and error handling, systemd update safety, Telegram DM policy docs, AGENTS.md template fixes
-- **[MyGo](https://github.com/egoist/mygo)** — 14 merged PRs: Windows clipboard formats, named Tester click validation, UI docs and CLI delta baseline fixes
+- **[MyGo](https://github.com/egoist/mygo)** — 28 merged PRs, including Windows clipboard formats, named Tester click validation, UI docs and CLI delta baseline fixes
 - **[agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol)** — Pilion Browser added to the clients directory
 - **[Qwen Code](https://github.com/QwenLM/qwen-code)** — MCP `readOnlyHint` annotation support in plan mode
 - **[Mastra](https://github.com/mastra-ai/mastra)** — unique `runId` per parallel workflow tool call
