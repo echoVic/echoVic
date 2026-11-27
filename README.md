@@ -50,11 +50,11 @@ Small desktop apps built with Go and native windows. [MyGo](https://github.com/e
 ## ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [从 0 到 1 搭建自己的 Coding Agent（六）：Prompt 与指令层：系统提示、AGENTS.md、按需加载](https://www.echovic.com/blog/ai/coding-agent-series-06-prompt) · 2026-11-26
 - [让子代理在终端里「活」过来：Codex、Claude Code 与 DeepSeek Harness 调研和 Orca 改造方案](https://www.echovic.com/blog/ai/orca-live-subagent-conversations-design) · 2026-11-24
 - [模型不再一个个调工具，它开始写脚本了](https://www.echovic.com/blog/ai/claude-code-code-mode-teardown) · 2026-11-18
 - [从 0 到 1 搭建自己的 Coding Agent（四）：模型与 Provider，流式、前缀缓存与无状态请求](https://www.echovic.com/blog/ai/coding-agent-series-04-provider) · 2026-11-16
-- [从 0 到 1 搭建自己的 Coding Agent（三）：入口、配置与运行模式](https://www.echovic.com/blog/ai/coding-agent-series-03-entry) · 2026-11-15
-- [从 0 到 1 搭建自己的 Coding Agent（二）：Harness 是什么](https://www.echovic.com/blog/ai/coding-agent-series-02-harness) · 2026-11-14<!-- BLOG-POST-LIST:END -->
+- [从 0 到 1 搭建自己的 Coding Agent（三）：入口、配置与运行模式](https://www.echovic.com/blog/ai/coding-agent-series-03-entry) · 2026-11-15<!-- BLOG-POST-LIST:END -->
 
 Source-code handbooks for [Codex](https://www.echovic.com/handbook/codex-internals), [pi](https://www.echovic.com/handbook/pi-internals) and [DeepSeek Harness](https://www.echovic.com/handbook/deepseek-harness-internals). More on [echovic.com](https://echovic.com) · [RSS](https://echovic.com/rss.xml)
 
