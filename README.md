@@ -50,11 +50,11 @@ Small desktop apps built with Go and native windows. [MyGo](https://github.com/e
 ## ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [搭建 Personal Agent（三）：没有人可以问](https://www.echovic.com/blog/ai/personal-agent-series-03-nobody-to-ask) · 2026-12-18
 - [从 0 到 1 搭建自己的 Coding Agent（十）：上下文与会话存储：以哪份记录为准](https://www.echovic.com/blog/ai/coding-agent-series-10-session-store) · 2026-12-15
 - [nano-banana-3 与 gpt-image-2.6 实测横评](https://www.echovic.com/blog/ai/nano-banana-3-vs-gpt-image-2-6) · 2026-12-10
 - [从 0 到 1 搭建自己的 Coding Agent（九）：长任务、中断与恢复：resume、回退、崩溃后接着跑](https://www.echovic.com/blog/ai/coding-agent-series-09-recovery) · 2026-12-09
-- [搭建 Personal Agent（二）：闹钟响了以后](https://www.echovic.com/blog/ai/personal-agent-series-02-after-the-alarm) · 2026-12-04
-- [搭建 Personal Agent（一）：模型之外的六样东西](https://www.echovic.com/blog/ai/personal-agent-series-01-six-modules) · 2026-12-03<!-- BLOG-POST-LIST:END -->
+- [搭建 Personal Agent（二）：闹钟响了以后](https://www.echovic.com/blog/ai/personal-agent-series-02-after-the-alarm) · 2026-12-04<!-- BLOG-POST-LIST:END -->
 
 Source-code handbooks for [Codex](https://www.echovic.com/handbook/codex-internals), [pi](https://www.echovic.com/handbook/pi-internals) and [DeepSeek Harness](https://www.echovic.com/handbook/deepseek-harness-internals). More on [echovic.com](https://echovic.com) · [RSS](https://echovic.com/rss.xml)
 
